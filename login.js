@@ -1,1 +1,1 @@
-https://snack.expo.dev/@hiuriki_ki/c391c1
+https://snack.expo.dev/@hiuriki_ki/projeto
